@@ -1,0 +1,25 @@
+{
+  "name": "frontend-product-jwt-crud",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Tugas 12 - Product Frontend (React + Vite) dengan JWT Authentication, terintegrasi dengan Product API NestJS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.1",
+    "react-toastify": "^11.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  }
+}
