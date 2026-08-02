@@ -61,7 +61,3 @@ Berjalan di `http://localhost:5173`
 Koleksi Postman tersedia di `backend/Product-JWT-API-Tugas12.postman_collection.json`,
 mencakup skenario register/login berhasil & gagal, akses endpoint dengan
 dan tanpa token, serta token invalid.
-
-## Penulis
-Fedhika Gatya Arzena — 24.11.6094 — 24S1IF03
-Universitas AMIKOM Yogyakarta
